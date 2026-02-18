@@ -14,7 +14,7 @@ $a = 1;
 //primera sintaxis del while, usando las llaves y estando en incremento
 while ($a <= 20) {
     echo $a ,  "<br>";
-    $a++;
+    $a++;//este es el contador
 }
 echo "incremento" ,"<p>";
 $b = 20;

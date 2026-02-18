@@ -1,12 +1,12 @@
 <?php
 /*
 los operadores aritmeticos son los simbolos para hacer operaciones basicas, las cuales son:
-suma = + 
-resta = -
-multiplicacion = *
-division = /
-resto de (modulo o residuo) = %
-exponenciacion = ** 
+suma: + 
+resta: -
+multiplicacion: *
+division: /
+resto de (modulo o residuo): %
+exponenciacion: ** 
 */
 
 /*

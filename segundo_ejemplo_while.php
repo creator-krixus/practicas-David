@@ -11,6 +11,7 @@ while ($c <= 12){
     $c++;
 }
 
+//decremento
 $d = 12;
 while ($d <= 12 && $d >=0){
     echo $numero," x ", $d," = ",$numero * $d , "<br>";

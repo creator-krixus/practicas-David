@@ -15,7 +15,7 @@ echo $nombre . "<p>";
 echo $hombre . "<p>";
 echo $_edad . "<p>";
 echo $_recivo . "<p>";
-//las variables son muy sensibles a los cambios en el codigo, entosces si escribes de una manera diferente una variable tendras error
+//las variables son muy sensibles a los cambios en el codigo, entonces si escribes de una manera diferente una variable tendras error
 echo $recivo . "<p>";
 
 //las variables pueden cambiar lo que se les haya almacenado

@@ -17,7 +17,7 @@ foreach($estudiantes_2 as $valor){
     echo $valor , "<br>";
 }
 //segunda sintaxis, sirve para mostar los valores dentro del array y para mostrar las claves con las que estan asociados los valores del array
-//esto orden no tiene que ser asi exactamente, tmabien puedes poner el valor primero y las claves despues
+//esto orden no tiene que ser asi exactamente, tambien puedes poner el valor primero y las claves despues
 foreach($numeros as $clave => $valor){
     echo "el numero ",$valor," se escribe como ", $clave , "<br>";
 }

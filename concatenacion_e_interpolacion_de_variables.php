@@ -11,8 +11,8 @@ echo $nombre,$pais,$edad . "<P>";
 $resultado = $nombre.$pais;
 echo $resultado , "<p>";
 
-/*la interpolacion de variables solo se puede hacer con strings que hagan uso de las comillas
-la interpolacion se hace escribiendo las variables dentro de las comillas
+/*la interpolacion de variables solo se puede hacer con strings que hagan uso de las comillas dobles, ya que las comillas simples no deja que las varibles funcionen
+la interpolacion se hace escribiendo las variables dentro de las comillas, tambien puedes escribir las variables dentro de llaves{} e igualmente seguira funcionando
 */
 
 echo "mi nombre es: $nombre y mi pais de residencia es: $pais";

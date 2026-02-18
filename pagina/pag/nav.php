@@ -9,6 +9,6 @@
 
 //nav sirve para crear una barra de navegacion del sitio
 //ul y li sirven para crear una lista, en este caso crearan una lista de enlaces
-//a heref=". . ."son los enlaces, y cuando haces click en index.php te manda a la pagina "Inicio" y en index2.php te manda a la pagina "Segundo"
+//a href=". . ."son los enlaces, y cuando haces click en index.php te manda a la pagina "Inicio" y en index2.php te manda a la pagina "Segundo"
 
 ?>

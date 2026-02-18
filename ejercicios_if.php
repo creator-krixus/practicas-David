@@ -8,7 +8,7 @@ if ($edad >= 18){{
     echo "el usuario es mayor de edad" , "<p>";
 }}
 
-//en un almacen se hace un %20 de descuento a los cuya compra supere los $100, cual sera la cantidad que pagara una persona por su compra?
+//en un almacen se hace un 20% de descuento a los cuya compra supere los $100, cual sera la cantidad que pagara una persona por su compra?
 
 $compra = 70;
 

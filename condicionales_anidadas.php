@@ -1,6 +1,6 @@
 <?php
 
-//las condiciones anidadas son tener estructuras if, if-else, if-elseif-else dentro de otro if
+//las condiciones anidadas son para tener estructuras if, if-else, if-elseif-else dentro de otro if
 
 $edad = 45;
 $genero = "mujer";

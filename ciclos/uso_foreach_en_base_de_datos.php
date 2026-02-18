@@ -3,7 +3,6 @@
 //para dejar guardado el como usar foreach con arrays multidimensionales
 
 $productos = [
-
     ["codigo" => "A0001", "descripcion" => "mouse"],
     ["codigo" => "A0002", "descripcion" => "teclado"],
     ["codigo" => "A0003", "descripcion" => "monitor"], 

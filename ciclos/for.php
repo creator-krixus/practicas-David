@@ -1,6 +1,6 @@
 <?php
 
-/* el for es usado normalmente cuando tenemos determinado cuantas veces se va a repetir el ciclo, en el for debemos incluir en la propia instruccion la
+/*el for es usado normalmente cuando tenemos determinado cuantas veces se va a repetir el ciclo, en el for debemos incluir en la propia instruccion la
 la variable del contador, la cual se incrementa o decrementa de forma automatica, el for tiene 2 sintaxis para usar, una con las llaves ya la otra con los 2 puntos
 y el endfor;
 */

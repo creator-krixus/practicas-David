@@ -8,11 +8,11 @@ a escribir de una manera distinta la constante
 //antiguo sintaxis para definir una constante
 define("NOMBRE", "jose");
 
-//que pasa cuando se trata de modificar la constante?
-define("NOMBRE", 3);
-
 echo NOMBRE . "<p>";
 
 //nueva sintaxis para definir una constante
 const EDAD = 53;
+
 echo EDAD;
+
+//asi como hay variables predefinidas en php tambien hay constantes predefinidas por php

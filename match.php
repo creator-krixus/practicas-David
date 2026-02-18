@@ -26,7 +26,7 @@ echo $resultado , "<p>";
 
 $edad = 34;
 
-
+//con true le decimos al match que no queremos hacer una comparacion de identico
 $resultado_2 = match (true){
     $edad >= 60 => "eres alguien de la tercera edad",
     $edad >= 30=> "eres un adulto",
